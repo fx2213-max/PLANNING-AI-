@@ -43,9 +43,11 @@ Pick your weakest answer. Change ONE thing, push, wait for the app to update (ab
 
 **Before:** (what it said)"In Queens, the most common housing problem reported is heat and hot water, with a total of 2,180 complaints. This is followed by unsanitary conditions with 650 reports and general issues with 389 reports."
 
-**After:** (what it says now)
+**After:** (what it says now)"In Queens, the most common housing problem reported is heat and hot water issues, with 2,180 reports. This is followed by unsanitary conditions with 650 reports and general problems with 389 reports."
 
+The answer improved slightly by replacing "complaints" with "reports," which better reflects the underlying problem records. However, the app still did not clearly explain the limited sample size, so the improvement was only partial.
 ## What leaves your control
 
 Every question sends your question, your table descriptions and some result rows to Google's free Gemini tier. In 2–3 sentences: is that acceptable for your data? What would you change before using this app with non-public data?
 
+In this project, using Gemini is acceptable because the housing complaint data comes from NYC Open Data and is publicly available. However, user questions, table descriptions, and query results are sent to Google, so I have limited control over the information process. Before using this app with non-public data, I'll try to remove sensitive information, restrict access to authorized users, and choose a service with stronger privacy and data protection controls.
