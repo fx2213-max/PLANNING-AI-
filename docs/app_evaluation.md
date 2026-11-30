@@ -31,17 +31,17 @@ Open "How this answer was made" every time: read the SQL and the rows, not just 
 
 Pick your weakest answer. Change ONE thing, push, wait for the app to update (about a minute), and ask the same question again.
 
-**Question:**
+**Question:**What are the most common housing problems reported in Queens?
 
-**What was wrong:**
+**What was wrong:** The app returned the correct numbers but described 2,180 housing problem records as "complaints." It also did not explain that the data only covers a limited recent sample, which could make the results seem more comprehensive than they are.
 
-**What I changed** (tick one and describe it):
+**What I changed** (tick one and describe it):I added instructions telling the AI to distinguish housing problem records from unique complaints and explain the limited coverage of the dataset.
 
 - [ ] the data dictionary (`docs/data_dictionary.md`): a clearer meaning, units or allowed values
-- [ ] `extra_instructions` in `app.toml`
+- [√] `extra_instructions` in `app.toml`
 - [ ] a new or changed table in `project.toml`
 
-**Before:** (what it said)
+**Before:** (what it said)"In Queens, the most common housing problem reported is heat and hot water, with a total of 2,180 complaints. This is followed by unsanitary conditions with 650 reports and general issues with 389 reports."
 
 **After:** (what it says now)
 

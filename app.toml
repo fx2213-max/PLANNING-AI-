@@ -53,4 +53,11 @@ Higher complaint counts do not necessarily indicate worse building quality.
 When the user asks about information not available in the database, explain the limitation instead of guessing.
 
 Use clear, simple English and include relevant numbers in your answers.
+
+When using COUNT(*) on housing_complaints, describe the
+results as "housing problem records", not "complaints".
+A single complaint may contain multiple problem records.
+
+Always clarify that the results are based on a limited
+recent sample of up to 5,000 housing problem records.
 """
