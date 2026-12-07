@@ -91,7 +91,10 @@ def flatten(rows):
 # ----------------------------------------------------------------------------
 def extract_socrata(src):
     """NYC Open Data and most city portals: pages of up to 1,000 rows, using $limit and $offset."""
-    params = {"$order": ":id"}                       # a stable order, so pages don't overlap
+    params = {"$order": ":id"}
+    if src.get("date_column"):
+        params["$order"] = f"{src['date_column']} DESC, :id DESC"
+                      # a stable order, so pages don't overlap
     if src.get("columns"):
         params["$select"] = ", ".join(src["columns"])
     where = [w for w in [src.get("filter", "")] if w]
